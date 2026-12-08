@@ -7,7 +7,7 @@ permalink: /publications/
 
 ### 2026
 
-**Ziyang Zhu**, **Jiawen Jiang**, **Ran Zhao**, **Lijuan Zhu**, **Feng Zhou**, **Hong Zhang**. HybSeq: a Nextflow-based pangenome pipeline for processing sequencing data from interspecific hybrids[J]. Zoological Applications, Advance online publication. DOI: https://doi.org/10.3724/za.2026.0031. [[Full Text](https://doi.org/10.3724/za.2026.0031)]
+**Ziyang Zhu**<sup>#</sup>, **Jiawen Jiang**<sup>#</sup>, **Ran Zhao**<sup>#</sup>, **Lijuan Zhu**, **Feng Zhou**, **Hong Zhang**. HybSeq: a Nextflow-based pangenome pipeline for processing sequencing data from interspecific hybrids[J]. Zoological Applications, Advance online publication. DOI: https://doi.org/10.3724/za.2026.0031. [[Full Text](https://doi.org/10.3724/za.2026.0031)]
 
 **Feng Zhou**<sup>#</sup>, **Jiawen Jiang**<sup>#</sup>, **Tianyu Lei**, **Yue Chang**, **Hong Zhang**<sup>\*</sup> (2026) Emerging hallmarks of functional proteins encoded by non-canonical ORFs. Wiley Interdisciplinary Reviews: RNA, 17, no. 5: e70063. doi: https://doi.org/10.1002/wrna.70063. [[Full Text](https://doi.org/10.1002/wrna.70063)]
 
